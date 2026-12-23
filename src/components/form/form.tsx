@@ -1,6 +1,7 @@
 import { Button, Group, Textarea, TextInput } from "@mantine/core";
 import { useForm } from "@mantine/form";
-import { FC, useState } from "react";
+import type { FC } from "react";
+import { useState } from "react";
 import { Title } from "src/components/atom/title";
 
 export const ContactForm: FC = () => {
