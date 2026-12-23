@@ -1,5 +1,13 @@
-# Next.js + TypeScript + Mantine + Tailwind CSS + ESLint + Prettier
+# 岩崎葉子 ポートフォリオ
 
-```bash
-yarn create next-app --example https://github.com/lightsound/Next.js-Mantine-TailwindCSS
-```
+名刺のQRコードのリンク先として使う、実績が分かる1ページの静的サイトです。
+
+## 構成
+
+- 依存ライブラリなし。`index.html` 1ファイルのみ（CSSはインライン）
+- ビルド不要。Vercelでは Framework Preset を「Other」にして、そのまま公開できます
+- 内容の更新は `index.html` を直接編集してください
+
+## 経緯
+
+以前は Next.js 13 + Mantine + microCMS 構成でしたが、ライブラリの更新が追いつかず停止していたため、2026年12月に依存ゼロの静的ページへ作り直しました。ブログ機能とmicroCMS連携は外しています。
