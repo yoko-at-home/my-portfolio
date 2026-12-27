@@ -7,6 +7,7 @@
 - 本文は `index.html`（CSSはインライン、表示切り替え用のJavaScriptあり）
 - ファビコンは `icon.svg`
 - ホーム画面用アイコンは `api/apple-touch-icon.js` がPNGを返します
+- アクセス計測は `index.html` 末尾の Vercel Web Analytics スクリプト（`/_vercel/insights/script.js`）で行います。Vercel のプロジェクトで Web Analytics を有効にしておく必要があります
 - ビルド不要。Vercelでは Framework Preset を「Other」にして公開できます
 - 内容の更新は `index.html` を直接編集してください。日本語を変えたら、同じファイル内の英訳（`EN`）も合わせて更新します
 - 選んだ言語はブラウザに保存され、次回も同じ言語で開きます
