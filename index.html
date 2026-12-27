@@ -4,12 +4,17 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>岩崎葉子 | 産業翻訳・Web開発・音楽団体の広報制作</title>
+<link rel="apple-touch-icon" sizes="180x180" href="/api/apple-touch-icon">
+<link rel="icon" type="image/svg+xml" href="/icon.svg">
+<meta name="apple-mobile-web-app-title" content="岩崎葉子">
+<meta name="application-name" content="岩崎葉子">
 <meta name="description" content="岩崎葉子のポートフォリオ。産業翻訳、Webサイト構築・保守、マンション管理支援アプリ、合唱団の広報制作全般、歌唱活動。">
 <style>
 :root{--ink:#2b2622;--muted:#6f655c;--accent:#9a5b3c;--bg:#faf7f2;--card:#fff;--line:#e7ded2}
 *{box-sizing:border-box}body{margin:0;font-family:"Hiragino Kaku Gothic ProN","Yu Gothic",sans-serif;color:var(--ink);background:var(--bg);line-height:1.8}
 main{max-width:760px;margin:0 auto;padding:0 20px 64px}
-header{padding:64px 0 32px;text-align:center}
+.langbar{position:sticky;top:0;z-index:10;display:flex;justify-content:flex-end;padding:12px 16px;background:var(--bg)}
+header{padding:24px 0 32px;text-align:center}
 header .en{letter-spacing:.25em;color:var(--accent);font-size:.85rem;text-transform:uppercase}
 h1{font-size:2.2rem;margin:.2em 0;letter-spacing:.08em}
 .tagline{color:var(--muted);margin:0}
@@ -27,9 +32,14 @@ ul.works span{color:var(--muted);font-size:.92rem}
 .timeline li{display:flex;gap:16px;padding:8px 0;border-bottom:1px dashed var(--line)}
 .timeline time{flex:0 0 8.5em;color:var(--accent);font-size:.92rem}
 footer{text-align:center;color:var(--muted);font-size:.85rem;padding:24px 0 8px}
+#langToggle{padding:6px 14px;border:1px solid var(--line);border-radius:999px;background:var(--card);color:var(--accent);cursor:pointer;font-size:.9rem}
+#langToggle:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 </style>
 </head>
 <body>
+<div class="langbar">
+<button id="langToggle" type="button" aria-label="Switch to English">EN</button>
+</div>
 <main>
 <header>
   <div class="en">Yoko Iwasaki</div>
@@ -63,14 +73,14 @@ footer{text-align:center;color:var(--muted);font-size:.85rem;padding:24px 0 8px}
 
 <h2>実績</h2>
 <ul class="works">
-  <li><b><a href="https://www.gen-scent.com">玄川リサーチ</a></b><span>香り研究の専門サイト。構築、保守、技術相談、マニュアル翻訳・レイアウト編集</span></li>
-  <li><b><a href="https://sakuraipiano.com">桜井ピアノスクール</a></b><span>初めて制作したWebサイト（2020年）。現在も保守継続中。近年の生徒獲得は主に本サイト経由</span></li>
-  <li><b>座間市演奏家連盟</b><span>WordPressによる記事投稿、トップページ・アーティストページの更新</span></li>
-  <li><b>パステル音楽教室</b><span>フルート・オカリナ教室のWebサイト保守・更新</span></li>
-  <li><b><a href="https://www.canon-cat.com/">Cattery Canon</a></b><span>メインクーン専門キャテリーのWebサイト保守</span></li>
-  <li><b><a href="https://minnano-parking.vercel.app">みんなの駐車場</a></b><span>来客用駐車場の予約状況をスマホで確認できる掲示アプリ</span></li>
+  <li><b><a href="https://www.gen-scent.com" target="_blank" rel="noopener noreferrer">玄川リサーチ</a></b><span>香り研究の専門サイト。構築、保守、技術相談、マニュアル翻訳・レイアウト編集</span></li>
+  <li><b><a href="https://sakuraipiano.com" target="_blank" rel="noopener noreferrer">桜井ピアノスクール</a></b><span>初めて制作したWebサイト（2020年）。現在も保守継続中。近年の生徒獲得は主に本サイト経由</span></li>
+  <li><b><a href="https://zama-musicartist.info" target="_blank" rel="noopener noreferrer">座間市演奏家連盟</a></b><span>WordPressによる記事投稿、トップページ・アーティストページの更新</span></li>
+  <li><b><a href="https://www.pastel-music.com/" target="_blank" rel="noopener noreferrer">パステル音楽教室</a></b><span>フルート・オカリナ教室のWebサイト保守・更新</span></li>
+  <li><b><a href="https://www.canon-cat.com/" target="_blank" rel="noopener noreferrer">Cattery Canon</a></b><span>メインクーン専門キャテリーのWebサイト保守</span></li>
+  <li><b><a href="https://minnano-parking.vercel.app" target="_blank" rel="noopener noreferrer">みんなの駐車場</a></b><span>来客用駐車場の予約状況をスマホで確認できる掲示アプリ</span></li>
   <li><b>みんなできれい</b><span>マンション管理人業務を住民で分担するためのWebアプリ</span></li>
-  <li><b>女声合唱団ポレポーレ</b><span>ホームページ、チラシ、プログラム、フォトブック、動画編集、YouTube配信</span></li>
+  <li><b><a href="https://polepole.netlify.app" target="_blank" rel="noopener noreferrer">女声合唱団ポレポーレ</a></b><span>ホームページ、チラシ、プログラム、フォトブック、動画編集、YouTube配信</span></li>
 </ul>
 
 <h2>経歴</h2>
@@ -87,27 +97,50 @@ footer{text-align:center;color:var(--muted);font-size:.85rem;padding:24px 0 8px}
 
 <footer>© Yoko Iwasaki</footer>
 </main>
-
-<button id="langToggle" type="button" style="position:fixed;top:16px;right:16px;padding:6px 14px;border:1px solid var(--line);border-radius:999px;background:var(--card);color:var(--accent);cursor:pointer;font-size:.9rem">EN</button>
 <script>
 const EN = {"岩崎 葉子": "Yoko Iwasaki", "産業翻訳 ／ Web開発 ／ 音楽団体の広報制作": "Technical Translation / Web Development / Publicity for Music Groups", "はじめまして。神奈川県座間市を拠点に、産業翻訳とWebサイトの構築・保守をしています。企業での翻訳・マニュアル作成に17年携わったのち、2020年からプログラミングを学び、地域の音楽団体や小規模事業者のサイトを複数構築・運用してきました。合唱団では歌うだけでなく、ホームページ、チラシ、プログラム、動画まで広報制作全般を担当しています。": "Hello. Based in Zama, Kanagawa, I work in technical translation and website development and maintenance. After 17 years of corporate translation and manual writing, I began learning programming in 2020 and have since built and maintained websites for local music groups and small businesses. In my choir, I not only sing but also handle all publicity production — website, flyers, programs, and video.", "できること": "What I Do", "産業翻訳・マニュアル編集": "Technical Translation & Manual Editing", "仕様書、複合機・ソフトウェアのマニュアル、オンラインヘルプの日英翻訳と品質管理。AIによる下訳の手直しでは、用語の統一、実機確認をベースとした読みやすさの編集を得意としています。専門機器の操作ガイド（35ページ）の翻訳とレイアウト編集を一括で請け負った実績があります。": "Japanese–English translation and quality management of specifications, manuals for multifunction printers and software, and online help. When revising AI drafts, I specialize in terminology consistency and readability editing grounded in hands-on device checking. I have handled a 35-page operating guide for specialized equipment, from translation through layout.", "Webサイト構築・保守": "Website Development & Maintenance", "Next.js／TypeScript／Tailwind CSSによるサイト構築と、公開後の保守・更新・技術相談対応。業者からの通知が「対応が必要かどうか」の判断も含めて、小規模事業者・団体の窓口になっています。": "Website development with Next.js, TypeScript, and Tailwind CSS, plus ongoing maintenance, updates, and technical support. I serve as the point of contact for small businesses and groups, including judging whether vendor notices require action.", "地域課題のWebアプリ": "Web Apps for Local Challenges", "マンション管理を住民で分担するためのアプリ「みんなできれい」、来客用駐車場の空き情報を掲示する「みんなの駐車場」を設計・開発。紙の台帳を正とし、住民は見るだけ・管理人のみ入力する、現場に合わせた運用設計が持ち味です。": "I designed and developed “Minnade Kirei,” an app for residents to share condominium management work, and “Minnano Parking,” which displays visitor parking availability. My strength is operational design fitted to the field: the paper ledger is authoritative, residents only view, and only the manager inputs data.", "音楽団体の広報制作": "Publicity Production for Music Groups", "女声合唱団ポレポーレのホームページ構築・管理、コンサートのチラシ・プログラム作成（Illustrator）、フォトブック作成（InDesign）、動画編集、YouTube配信まで一貫して担当しています。": "For the women’s choir Polepole, I handle everything from website development and management to concert flyers and programs (Illustrator), photobooks (InDesign), video editing, and YouTube distribution.", "実績": "Selected Work", "玄川リサーチ": "Gen-Scent Research Laboratory", "香り研究の専門サイト。構築、保守、技術相談、マニュアル翻訳・レイアウト編集": "Specialist site for scent research. Development, maintenance, technical support, manual translation and layout editing.", "桜井ピアノスクール": "Sakurai Piano School", "初めて制作したWebサイト（2020年）。現在も保守継続中。近年の生徒獲得は主に本サイト経由": "My first website (2020), still maintained today. Most new students in recent years have come through this site.", "座間市演奏家連盟": "Zama Musicians Association", "WordPressによる記事投稿、トップページ・アーティストページの更新": "WordPress article posting and updates to the top and artist pages.", "パステル音楽教室": "Pastel Music School", "フルート・オカリナ教室のWebサイト保守・更新": "Website maintenance and updates for a flute and ocarina school.", "メインクーン専門キャテリーのWebサイト保守": "Website maintenance for a Maine Coon cattery.", "みんなの駐車場": "Minnano Parking", "来客用駐車場の予約状況をスマホで確認できる掲示アプリ": "A display app for checking visitor parking reservations on a smartphone.", "みんなできれい": "Minnade Kirei", "マンション管理人業務を住民で分担するためのWebアプリ": "A web app for residents to share condominium manager duties.", "女声合唱団ポレポーレ": "Women’s Choir Polepole", "ホームページ、チラシ、プログラム、フォトブック、動画編集、YouTube配信": "Website, flyers, programs, photobook, video editing, and YouTube distribution.", "経歴": "Background", "2022年〜現在": "2022–present", "フリーランスとしてWebサイト構築・保守、技術相談、専門マニュアルの翻訳・レイアウト編集": "Freelance website development and maintenance, technical support, and translation and layout editing of specialist manuals.", "2020年〜": "2020–", "プログラミング学習を開始し、Webサイトを複数構築・公開": "Began learning programming; built and published multiple websites.", "2004年〜2020年": "2004–2020", "複数のメーカーで翻訳、翻訳品質管理、マニュアル作成、Webサイト管理に従事（17年）": "Translation, translation quality management, manual writing, and website management at several manufacturers (17 years).", "1998年〜2003年": "1998–2003", "英国在住。教会の聖歌隊に参加": "Lived in the UK; sang in a church choir.", "1988年〜1991年": "1988–1991", "大手書店にて洋書の輸入業務": "Imported foreign books at a major bookseller.", "歌唱活動": "Singing", "声楽を高木鳩子氏、セリグ福乃氏に、日本歌曲を星野敦子氏に学びました。英国国教会 St John the Divine の聖歌隊に参加。現在は女声合唱団ポレポーレ、座間市民混声合唱団に所属し、ソプラノとオブリガートを担当。認知症カフェでのライブ出演など、地域の音楽シーンがより豊かになることを願って活動しています。": "I studied voice with Nihoko Takagi and Fukuno Selig, and Japanese songs with Atsuko Hoshino. I sang in the choir of St John the Divine (Church of England). I currently belong to the women’s choir Polepole and the Zama Citizens’ Mixed Choir, singing soprano and obbligato. I also perform at dementia cafés, hoping to enrich the local music scene."};
-let lang = localStorage.getItem('lang') || 'ja';
-function applyLang(l){
-  lang = l; localStorage.setItem('lang', l);
-  document.documentElement.lang = l;
-  document.getElementById('langToggle').textContent = l === 'ja' ? 'EN' : '日本語';
-  document.querySelectorAll('main *').forEach(el => {
+const META = {
+  ja: {
+    title: "岩崎葉子 | 産業翻訳・Web開発・音楽団体の広報制作",
+    description: "岩崎葉子のポートフォリオ。産業翻訳、Webサイト構築・保守、マンション管理支援アプリ、合唱団の広報制作全般、歌唱活動。",
+    appName: "岩崎葉子",
+    toggle: "EN",
+    toggleLabel: "Switch to English"
+  },
+  en: {
+    title: "Yoko Iwasaki | Technical Translation, Web Development, Music Publicity",
+    description: "Portfolio of Yoko Iwasaki. Technical translation, website development and maintenance, condominium management apps, and publicity production for music groups.",
+    appName: "Yoko Iwasaki",
+    toggle: "日本語",
+    toggleLabel: "日本語に切り替える"
+  }
+};
+const toggle = document.getElementById("langToggle");
+const description = document.querySelector('meta[name="description"]');
+const appleTitle = document.querySelector('meta[name="apple-mobile-web-app-title"]');
+const appName = document.querySelector('meta[name="application-name"]');
+let lang = localStorage.getItem("lang") === "en" ? "en" : "ja";
+function applyLang(next){
+  lang = next === "en" ? "en" : "ja";
+  localStorage.setItem("lang", lang);
+  const meta = META[lang];
+  document.documentElement.lang = lang;
+  document.title = meta.title;
+  description.content = meta.description;
+  appleTitle.content = meta.appName;
+  appName.content = meta.appName;
+  toggle.textContent = meta.toggle;
+  toggle.setAttribute("aria-label", meta.toggleLabel);
+  document.querySelectorAll("main *").forEach(el => {
     if (el.children.length === 0) {
-      const t = el.textContent.trim();
-      if (!el.dataset.ja) el.dataset.ja = t;
-      el.textContent = l === 'en' ? (EN[el.dataset.ja] || el.dataset.ja) : el.dataset.ja;
+      const text = el.textContent.trim();
+      if (!el.dataset.ja) el.dataset.ja = text;
+      el.textContent = lang === "en" ? (EN[el.dataset.ja] || el.dataset.ja) : el.dataset.ja;
     }
   });
-  document.title = l === 'en' ? 'Yoko Iwasaki | Technical Translation, Web Development, Music Publicity' : '岩崎葉子 | 産業翻訳・Web開発・音楽団体の広報制作';
 }
-document.getElementById('langToggle').addEventListener('click', () => applyLang(lang === 'ja' ? 'en' : 'ja'));
+toggle.addEventListener("click", () => applyLang(lang === "ja" ? "en" : "ja"));
 applyLang(lang);
 </script>
-
 </body>
 </html>
